@@ -4,6 +4,13 @@
 
 An unofficial head tracking mod for Control: Ultimate Edition that moves the camera with your head while your mouse or controller keeps aiming, driven by OpenTrack over UDP, with no VR headset required.
 
+> [!IMPORTANT]
+> **I’ve moved all my modding to [HeadStart](https://github.com/itsloopyo/headstart).**
+>
+> Got a webcam? You’re ready to look around corners and lean into turns. Install HeadStart once, turn on **Auto head tracking**, and launch your games as usual. HeadStart kicks in whenever you switch to a supported game.
+>
+> It’s free on Windows and Linux, works with OpenTrack too, and even lets you play some games in stereoscopic 3D or VR. [Get HeadStart and see which games are supported](https://github.com/itsloopyo/headstart#supported-games).
+
 ## Features
 
 - **Decoupled look and aim** - head movement steers the camera; aim stays on your mouse or controller
@@ -17,11 +24,6 @@ An unofficial head tracking mod for Control: Ultimate Edition that moves the cam
 - Windows 10 or 11, 64-bit.
 
 ## Installation
-
-### Lopari
-
-Download [Lopari](https://lopari.app), choose **Control: Ultimate Edition**, and click
-**Play with head tracking**.
 
 ### Standalone Installer
 
@@ -287,7 +289,6 @@ Output: `bin/Release/ControlHeadTracking.asi`.
 ## Community & Support
 
 - Discord: [Loop's Head Tracking Hangout](https://discord.com/invite/dxyZdyFNT9) - setup help, bug reports, and new-release announcements
-- [Lopari](https://lopari.app) - free Windows launcher with one-click install and launch for the released head-tracking mods
 - [Headcam](https://headcam.app) - free app that turns your iPhone or Android phone into the head tracker
 
 ## License
